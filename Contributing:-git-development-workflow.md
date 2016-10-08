@@ -37,7 +37,7 @@ $ git clone https://github.com/_username_/CoolProp.git
 
 ```bash
 $ cd Semantic-Components-Open-Semantic-Framework
-$ git remote add upstream https://github.com/structureddynamics/Semantic-Components-Open-Semantic-Framework.git
+$ git remote add upstream https://github.com/CoolProp/CoolProp.git
 ```
 
 ## Keeping your master up-to-date!
@@ -51,30 +51,31 @@ $ git pull --rebase
 ## Branching Model
 The following names will be used to differentiate between the different repositories:
 
-* **upstream** - The “official” Semantic Components repository (what is on Structured Dynamics's GitHub account)
+* **upstream** - The “official” CoolProp repository (what is on CoolProp's GitHub account)
 * **origin** - Your fork of the official repository on GitHub (what is on your GitHub account)
 * **local** - This will be your local clone of **origin** (what is on your computer)
 
-As a **contributor** you will push your completed **local** topic branch to **origin**. As a **contributor** you will pull updates from **upstream**. As a **collaborator** (write-access) you will merge branches from **contributors** into **upstream**.
+As a **contributor** you will push your completed **local** topic branch to **origin**. As a **contributor** you will pull updates from **upstream**.
 
 ## Primary Branches
-The upstream repository holds the following primary branches:
+The upstream repository holds the following primary branch:
 
 * **upstream/master** Development towards the next release.
-* **upstream/x.y.z** Maintenance branches of existing releases.
+* **upstream/release** Release versions of the code - no development.
+* There may be other branches from time to time (develop, release, etc.) that the main collaboration team uses to do their own development, but you don't need to worry about them at this time.
 
 These branches exist in parallel, are permanent and are defined as follows:
 
-**upstream/master** is the branch where the source code of **HEAD** always reflects the latest version. Each released major stable version will be a tagged commit in a **upstream/x.y.z** branch.
+**upstream/master** is the branch where the source code of **HEAD** always reflects the latest version. Each released major stable version will be a tagged commit in the **upstream/master** branch.
 
 > **NOTE** You should never commit to your forked **origin/master**. Changes to **origin/master** will never be merged into **upstream/master**. All work must be done in a **topic branch**, which are explained below.
 
 ## Topic Branches
 Topic branches are for contributors to develop bug fixes, new features, etc. so that they can be easily merged to **master**. They must follow a few simple rules as listed below:
 
-* May branch off from: **master** or a **x.y.z** branch.
-* Must merge back into: **master** and any affected **x.y.z** branch that should get the same changes, but remember that release branches usually only get bug fixes, with rare exceptions.
-* Branch naming convention: anything except **master** and **x.y.z**. If the topic is related to a [GitHub issue on the Semantic Components (**upstream**) project](https://github.com/structureddynamics/Semantic-Components-Open-Semantic-Framework/issues?direction=desc&sort=comments&state=closed), then name it **topic-#** where **#** is the number of the GitHub issue, i.e. **topic-13**. You should consider creating an issue on that issue tracker **before** starting a new topic branch. That way, people will be able to know what you are doing with your topic branch.
+* Should branch off from: **master** branch.
+* Must merge back into: **master** branch that should get the same changes, but remember that release branches usually only get bug fixes, with rare exceptions.
+* Branch naming convention: anything except **master**. If the topic is related to a [GitHub issue on the Semantic Components (**upstream**) project](https://github.com/structureddynamics/Semantic-Components-Open-Semantic-Framework/issues?direction=desc&sort=comments&state=closed), then name it **topic-#** where **#** is the number of the GitHub issue, i.e. **topic-13**. You should consider creating an issue on that issue tracker **before** starting a new topic branch. That way, people will be able to know what you are doing with your topic branch.
 
 Topic branches are used to develop new features and fix reported issues. When starting development of a feature, the target release in which this feature will be incorporated may well be unknown. The essence of a topic branch is that it exists as long as the feature is in development, but will eventually be merged back into **master** or a **x.y.z** branch (to add the new feature or bugfix to a next release) or discarded (in case of a disappointing experiment).
 
