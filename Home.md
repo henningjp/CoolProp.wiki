@@ -3,7 +3,7 @@
 
 ## Menu
 
-[[Contributing to CoolProp|Contributing]]
+[[Contributing to CoolProp|Contributing-to-CoolProp]]
 
 Menu Item 2
 
