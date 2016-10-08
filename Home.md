@@ -3,7 +3,8 @@
 
 This is a fork of CoolProp/CoolProp and is used for active development and making pull requests directly to CoolProp/CoolProp.  If you wish to contribute, please fork from that upstream location, not this one.  These wiki pages are also under development and will be migrated to CoolProp/CoolProp/wiki once they are polished up.  
 
-* [[Contributing:-git-development-workflow|Contributing:-git-development-workflow]]
+* Main [**CoolProp**](http://www.coolprop.org) information page [CoolProp.org](http://www.coolprop.org)
+* [[Contributing: git development workflow|Contributing:-git-development-workflow]]
 * Menu Item 2
 * Menu Item 3
 * Menu Item 4
