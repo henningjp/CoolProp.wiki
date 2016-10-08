@@ -3,7 +3,7 @@
 This documentation aims to document how contributors and collaborators should work when using Git, GitHub and the development workflow. This workflow supports the parallel development on multiple major versions of Semantic Components. However, older versions only get bug fixes and no new features. This Git workflow is **greatly** inspired by the development workflow of the [Structured Dynamics](http://www.doctrine-project.org/) project (in fact, it is same one, with some modifications related to the CoolProp project).
 
 # About
-[CoolProp](http:\\www.coolprop.org) is a C++ library that implements:  
+[CoolProp](http://www.coolprop.org) is a C++ library that implements:  
 * Pure and pseudo-pure fluid equations of state and transport properties for 122 components
 * Mixture properties using high-accuracy Helmholtz energy formulations
 * Correlations of properties of incompressible fluids and brines
