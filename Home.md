@@ -1,23 +1,15 @@
 ![CoolProp Logo](http://www.coolprop.org/_static/CoolPropLogo.png)
 # Welcome to the henningjp/CoolProp Wiki!
 
-## Menu
 
-[[Contributing to CoolProp|Contributing-to-CoolProp:-git-development-workflow]]
-
-Menu Item 2
-
-Menu Item 3
-
-Menu Item 4
-
-Menu Item 5
-
-[[Link to Internal Reference|Internal-Reference]]
-
-Menu Item 7
-
-Menu Item 8
+* [[Contributing:-git-development-workflow|Contributing:-git-development-workflow]]
+* Menu Item 2
+* Menu Item 3
+* Menu Item 4
+* Menu Item 5
+* [[Link to Internal Reference|Internal-Reference]]
+* [[Link to Home Header|Home#Internal-Reference]]
+* Menu Item 8
 
 
 ## Some other stuff
