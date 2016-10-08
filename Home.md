@@ -8,7 +8,7 @@
 * Menu Item 4
 * Menu Item 5
 * [[Link to Internal Reference|Internal-Reference]]
-* [Link to Home Header](https://github.com/henningjp/CoolProp/wiki#internal-reference)
+* [Link to Home Header](#internal-reference)
 * Menu Item 8
 
 
