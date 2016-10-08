@@ -9,9 +9,9 @@ This is a fork of CoolProp/CoolProp and is used for active development and makin
 * Menu Item 3
 * Menu Item 4
 * Menu Item 5
+* _**Some internal link tests...**_
 * [[Link to Internal Reference|Internal-Reference]]
 * [Link to Home Header](#internal-reference)
-* Menu Item 8
 
 
 ## Some other stuff
