@@ -3,7 +3,7 @@
 
 ## Menu
 
-[[Contributing to CoolProp|Contributing-to-CoolProp]]
+[[Contributing to CoolProp|Contributing-to-CoolProp:-git-development-workflow]]
 
 Menu Item 2
 
