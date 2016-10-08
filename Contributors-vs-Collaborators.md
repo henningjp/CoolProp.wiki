@@ -6,4 +6,4 @@ Before continuing you need to understand the difference between a contributor an
 
 Continue reading to learn about the workflow for both contributors and collaborators.
 
-[Home]
+[[Home|Home]]
