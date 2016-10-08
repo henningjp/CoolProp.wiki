@@ -8,7 +8,7 @@
 * Menu Item 4
 * Menu Item 5
 * [[Link to Internal Reference|Internal-Reference]]
-* [[Link to Home Header|Home#Internal-Reference]]
+* [[Link to Home Header|#Internal-Reference]]
 * Menu Item 8
 
 
