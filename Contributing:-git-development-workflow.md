@@ -1,9 +1,15 @@
 # Contribute
 
-This documentation aims to document how contributors and collaborators should work when using Git, GitHub and the development workflow. This workflow supports the parallel development on multiple major versions of Semantic Components. However, older versions only get bug fixes and no new features. This Git workflow is **greatly** inspired by the development workflow of the [Structured Dynamics](http://www.doctrine-project.org/) project (in fact, it is same one, with some modifications related to the Semantic Components project).
+This documentation aims to document how contributors and collaborators should work when using Git, GitHub and the development workflow. This workflow supports the parallel development on multiple major versions of Semantic Components. However, older versions only get bug fixes and no new features. This Git workflow is **greatly** inspired by the development workflow of the [Structured Dynamics](http://www.doctrine-project.org/) project (in fact, it is same one, with some modifications related to the CoolProp project).
 
 # About
-A Semantic Component is a component or widget that takes record(s) description(s) and irXML schema(s) as input, and then outputs some (possibly interactive) visualization(s) of that record. Depending on the logic described in the input schema(s) and the input record(s) description(s), the Semantic Component may behave differently or provide presentation options to users. 
+[CoolProp](http:\\www.coolprop.org) is a C++ library that implements:  
+* Pure and pseudo-pure fluid equations of state and transport properties for 122 components
+* Mixture properties using high-accuracy Helmholtz energy formulations
+* Correlations of properties of incompressible fluids and brines
+* Highest accuracy psychrometric routines
+* User-friendly interface around the full capabilities of NIST REFPROP
+* Cubic equations of state (SRK, PR)
 
 # Contributors vs Collaborators
 Before continuing you need to understand the difference between a contributor and a collaborator.
