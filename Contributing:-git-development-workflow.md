@@ -20,19 +20,20 @@ This documentation aims to document how contributors and collaborators should wo
 ![StructuredDynamics's Git Development Workflow](http://structureddynamics.com/images/dev/sd_git_development_workflow_v3.png)
 
 ## Who is a contributor? 
-A contributor can be anyone! It could be you. Continue reading this section if you wish to get involved and contribute back to Semantic Components.
+A contributor can be anyone! It could be you. Continue reading this section if you wish to get involved and contribute back to CoolProp.
 
 ## Initial Setup
-* Setup a [GitHub](https://github.com/) account
-* Fork the [repository](https://github.com/structureddynamics/Semantic-Components-Open-Semantic-Framework) of the project
-* Clone your fork locally
+* Install Git on your local machine - There are a number of versions that will work, but we'll be working in the command line mode here.
+* Setup a [GitHub](https://github.com/) account.
+* Fork the [repository](https://github.com/CoolProp/CoolProp) of the project - This creates a copy of the entirety of the CoolProp repository in your account _MyGitHubAccount/CoolProp_ that you created in the previous step.  This location will typically be called **Origin** by git.
+* Clone your fork locally - This creates a copy of your GitHub repository (above) on your local machine.  This is where you will do your development and testing and make pull requests back to the **Upstream** repository, _CoolProp/CoolProp_
 
 
 ```bash
-$ git clone https://github.com/username/Semantic-Components-Open-Semantic-Framework.git
+$ git clone https://github.com/_username_/CoolProp.git
 ```
 
-* Enter the Semantic Components directory and add the upstream remote
+* Enter the CoolProp directory and add the **upstream** remote
 
 ```bash
 $ cd Semantic-Components-Open-Semantic-Framework
