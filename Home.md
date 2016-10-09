@@ -5,4 +5,4 @@ This is a fork of CoolProp/CoolProp and is used for active development and makin
 
 * Main [**CoolProp**](http://www.coolprop.org) information page [CoolProp.org](http://www.coolprop.org)
 * [[Contributing: git development workflow|Contributing:-git-development-workflow]]
-* [[Contributing: git development workflow|Contributing:-git-development-workflow]]
+* [[Collaborating: git development workflow|Collaborating:-git-development-workflow]]
