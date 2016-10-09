@@ -19,7 +19,7 @@ The CoolProp collaboration team will use a slightly different Collaboration Work
 
 ## Overview
 
-![StructuredDynamics's Git Development Workflow](http://structureddynamics.com/images/dev/sd_git_development_workflow_v3.png)
+![CoolProp's Git Development Workflow](https://github.com/henningjp/WikiImages/blob/master/GItHub%20Workflow.png)
 
 ## Who is a contributor? 
 A contributor can be anyone! It could be you. Continue reading this section if you wish to get involved and contribute back to CoolProp.
