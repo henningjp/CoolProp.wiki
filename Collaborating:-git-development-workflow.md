@@ -44,13 +44,13 @@ The `–no-ff` flag causes the merge to always create a new commit object, even 
 
 ## Release branches
 
-**_Ian & Jon need to add content here_**
+**_Ian & Jorrit need to add content here_**
 
 ## Tagging a Release  
 
-**_Ian & Jon need to add content here_**
+**_Ian & Jorrit need to add content here_**
 
 ## Any Other Branches Worth Mentioning
 
-**_Ian & Jon need to add content here_**
+**_Ian & Jorrit need to add content here_**
 
