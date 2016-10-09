@@ -3,11 +3,13 @@
 
 Collaborators are those who have been granted write access to the main repository of a project, in this case CoolProp/CoolProp. This repository will be referred to as **upstream** in this document.
 
-You might want want to know how a collaborator is different from a [[contributor|Contributing:-git-development-workflow]]. The **Collaborator Workflow** is used primarily for the following:
+You might want want to know [[how a collaborator is different from a contributor|Contributor-vs-Collaborator]]. The **Collaborator Workflow** is used primarily for the following:
 
 * Merging **contributor** branches into **upstream/master** and/or **upstream/release** branches.
 * Creating **upstream/development** branches.
 * Tagging released versions within **master** and **release** branches.
+
+If you are not a CoolProp Collaborator, you will want to use the [[Contributor|Contributing:-git-development-workflow]] workflow.
 
 ## Branching Model
 ### Merging topic branches
