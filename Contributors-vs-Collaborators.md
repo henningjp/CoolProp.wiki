@@ -6,5 +6,6 @@ Before continuing you need to understand the difference between a contributor an
 
 Continue reading to learn about the workflow for both contributors and collaborators.
 
-[[Back|Contributing:-git-development-workflow]]  
+[[Back to Contributing Workflow|Contributing:-git-development-workflow]]  
+[[Back to Collaboration Workflow|Collaborating:-git-development-workflow]]  
 [[Home|Home]]
