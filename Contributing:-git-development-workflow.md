@@ -38,7 +38,7 @@ $ git clone https://github.com/_username_/CoolProp.git
 * Enter the CoolProp directory and add the **upstream** remote
 
 ```bash
-$ cd Semantic-Components-Open-Semantic-Framework
+$ cd CoolProp
 $ git remote add upstream https://github.com/CoolProp/CoolProp.git
 ```
 
