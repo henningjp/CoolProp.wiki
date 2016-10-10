@@ -1,6 +1,6 @@
 # Contributing
 
-This documentation aims to document how contributors should work when using Git, GitHub, and the development workflow. This workflow supports the parallel development on multiple major versions of Semantic Components. However, older versions only get bug fixes and no new features. This Git workflow is **greatly** inspired by the development workflow of the [Structured Dynamics](http://www.doctrine-project.org/) project.
+This documentation aims to document how contributors should work when using Git, GitHub, and the development workflow. This workflow supports the parallel development on multiple major versions of CoolProp. However, older versions only get bug fixes and no new features. This Git workflow is **greatly** inspired by the development workflow of the [Structured Dynamics](http://www.doctrine-project.org/) project.
 
 # About
 [CoolProp](http://www.coolprop.org) is a C++ library that implements:  
@@ -77,7 +77,7 @@ Topic branches are for contributors to develop bug fixes, new features, etc. so 
 
 * Should branch off from: **master** branch.
 * Must merge back into: **master** branch that should get the same changes, but remember that release branches usually only get bug fixes, with rare exceptions.
-* Branch naming convention: anything except **master**. If the topic is related to a [GitHub issue on the Semantic Components (**upstream**) project](https://github.com/structureddynamics/Semantic-Components-Open-Semantic-Framework/issues?direction=desc&sort=comments&state=closed), then name it **topic-#** where **#** is the number of the GitHub issue, i.e. **topic-13**. You should consider creating an issue on that issue tracker **before** starting a new topic branch. That way, people will be able to know what you are doing with your topic branch.
+* Branch naming convention: anything except **master**. If the topic is related to a [GitHub issue on the CoolProp (**upstream**) project](https://github.com/CoolProp/CoolProp/issues?direction=desc&sort=comments&state=closed), then name it **topic-#** where **#** is the number of the GitHub issue, i.e. **topic-13**. You should consider creating an issue on that issue tracker **before** starting a new topic branch. That way, people will be able to know what you are doing with your topic branch.
 
 Topic branches are used to develop new features and fix reported issues. When starting development of a feature, the target release in which this feature will be incorporated may well be unknown. The essence of a topic branch is that it exists as long as the feature is in development, but will eventually be merged back into **master** or a **x.y.z** branch (to add the new feature or bugfix to a next release) or discarded (in case of a disappointing experiment).
 
@@ -124,7 +124,7 @@ Finished topic branches should be pushed to **origin** for a **collaborator** to
 
 ```bash
 $ git push origin topic-13
-To git@github.com:hobouser/Semantic-Components-Open-Semantic-Framework.git
+To git@github.com:hobouser/CoolProp.git
     * [new branch]      topic-13 -> topic-13
 ```
 
