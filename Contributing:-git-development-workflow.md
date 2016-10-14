@@ -84,8 +84,8 @@ These branches exist in parallel, are permanent and are defined as follows:
 Topic branches are where contributors develop bug fixes, new features, etc. so that they can be easily merged to **upstream/master** by the project owners. They must follow a few simple rules as listed below:
 
 * Should branch off from: **master** branch.
-* Should be pushed to: **origin** where a pull request can be initiated to the **upstream** repository.
-* Should _**not**_ be merged directly back into: local **master** branch.  The local **master** branch should be [kept up-to-date](#keeping-your-master-up-to-date) by pulling from the **upstream/master** once your pull requests have been accepted and merged into the **upstream** repository by the owners.
+* Should be pushed to: **origin** (_where a pull request can be initiated to the **upstream** repository_).
+* Should _**not**_ be merged directly back into: local **master** branch.  _The local **master** branch should be [kept up-to-date](#keeping-your-master-up-to-date) by pulling from the **upstream/master** once your pull requests have been accepted and merged into the **upstream** repository by the owners._
 * Branch naming convention: anything except **master**. If the topic is related to a [GitHub issue on the CoolProp (**upstream**) project](https://github.com/CoolProp/CoolProp/issues?direction=desc&sort=comments&state=closed), then name it **topic-#** where **#** is the number of the GitHub issue, i.e. **topic-13**. You should consider creating an issue on that issue tracker **before** starting a new topic branch. That way, people will be able to know what you are doing with your topic branch.
 
 Topic branches are used to develop new features and fix reported issues. When starting development of a feature, the target release in which this feature will be incorporated may well be unknown. The essence of a topic branch is that it exists as long as the feature is in development, but will eventually be merged back into **master** or a **x.y.z** branch (to add the new feature or bugfix to a next release) or discarded (in case of a disappointing experiment).
