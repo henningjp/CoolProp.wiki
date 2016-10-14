@@ -49,9 +49,15 @@ Once all this is done, you’ll be able to keep your local master up to date wit
 
 ```bash
 $ git checkout master
-$ git pull --rebase
+$ git pull --rebase upstream master
 ```
+  
+You will also need to push any updates to your forked repository on Github with:  
 
+```bash
+$ git push origin master
+```
+  
 ## Branching Model
 The following names will be used to differentiate between the different repositories:
 
