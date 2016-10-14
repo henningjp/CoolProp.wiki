@@ -1,4 +1,4 @@
-![CoolProp Logo](http://www.coolprop.org/_static/CoolPropLogo.png)
+![CoolProp Logo](https://github.com/henningjp/WikiImages/blob/master/CoolProp.png)
 # Welcome to the henningjp/CoolProp Wiki!  
 
 This is a fork of CoolProp/CoolProp and is used for active development and making pull requests directly to CoolProp/CoolProp.  If you wish to contribute, please fork from that upstream location, not this one.  These wiki pages are also under development and will be migrated to CoolProp/CoolProp/wiki once they are polished up.  
