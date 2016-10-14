@@ -4,15 +4,6 @@ This documentation aims to document how contributors should work when using Git,
 
 ![XKCD Comic](http://imgs.xkcd.com/comics/git.png)  
 
-# About
-[CoolProp](http://www.coolprop.org) is a C++ library that implements:  
-* Pure and pseudo-pure fluid equations of state and transport properties for 122 components
-* Mixture properties using high-accuracy Helmholtz energy formulations
-* Correlations of properties of incompressible fluids and brines
-* Highest accuracy psychrometric routines
-* User-friendly interface around the full capabilities of NIST REFPROP
-* Cubic equations of state (SRK, PR)
-
 # [[Contributors vs Collaborators|Contributors-vs-Collaborators]]  
   
 The CoolProp collaboration team will use a slightly different Collaboration Workflow 
