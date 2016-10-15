@@ -84,10 +84,18 @@ Topic branches are used to develop new features and fix reported issues. When st
 Topic branches should exist in your **local** and **origin** repositories only, there is no need for them to exist in **upstream**.
 
 ## Working on topic branches
-First create an appropriately named branch. When starting work on a new topic, branch off from **upstream/master** or a **upstream/x.y.z** branch:
+First create an appropriately named branch. When starting work on a new topic, make sure that  
+1. Your local **master** is up-to-date with upstream/master
+1. You use the default starting point (master HEAD)
 
 ```bash
-$ git checkout -b topic-13 upstream/master
+$ git branch topic-13
+$ git checkout topic-13
+Switched to branch 'topic-13'
+```
+- or alternatively use the convenience option (-b) on checkout to create the branch and check it out in one step - 
+```bash
+$ git checkout -b topic-13
 Switched to a new branch "topic-13"
 ```
 Now do some work, make some changes then commit them:
