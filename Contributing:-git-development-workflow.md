@@ -85,8 +85,8 @@ Topic branches should exist in your **local** and **origin** repositories only, 
 
 ## Working on topic branches
 First create an appropriately named branch. When starting work on a new topic, make sure that  
-1. Your local **master** is up-to-date with upstream/master
-1. You use the default starting point (master HEAD)
+1. Your local **master** is up-to-date with upstream/master  
+2. You use the default starting point (master HEAD)
 
 ```bash
 $ git branch topic-13
