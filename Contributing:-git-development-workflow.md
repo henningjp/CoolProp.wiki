@@ -2,8 +2,6 @@
 
 This documentation aims to document how contributors should work when using Git, GitHub, and the development workflow. This workflow supports the parallel development on multiple major versions of CoolProp. However, older versions only get bug fixes and no new features. This Git workflow is **greatly** inspired by the development workflow of the [Structured Dynamics](http://www.doctrine-project.org/) project.
 
-![XKCD Comic](http://imgs.xkcd.com/comics/git.png)  
-
 # [[Contributors vs Collaborators|Contributors-vs-Collaborators]]  
   
 The CoolProp collaboration team will use a slightly different Collaboration Workflow 
@@ -167,4 +165,8 @@ Remove your remote branch at origin:
 ```bash
 $ git push origin :topic-13
 ```
+
+# One for the Road  
+![XKCD Comic](http://imgs.xkcd.com/comics/git.png)  
+
 
