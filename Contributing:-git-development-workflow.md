@@ -126,22 +126,21 @@ If you need to pull master into your branch after it has already been pushed rem
 ```bash
 $ git pull
 ```
-Push your branch to **origin**:
-
-Finished topic branches should be pushed to **origin** for a **collaborator** to review and pull into **upstream** as appropriate:
+Push your development branch to **origin** (not master!):
 
 ```bash
 $ git push origin topic-13
 To git@github.com:hobouser/CoolProp.git
     * [new branch]      topic-13 -> topic-13
 ```
+> **WARNING** Do not pull your changes into your local **master**, push **master** to **origin**, and generate your pull request from there; it will send the complete commit history of your local repository with the pull request and annoy your upstream collaborator on a grand scale.  
 
-Now you are ready to send a pull request from this branch, and update the GitHub issue tracker, to let a collaborator know your branch can be merged.
+This puts your development branch on your forked repository on GitHub. Now you are ready to send a pull request from this branch on **origin** to the **upstream** repository (and update the GitHub issue tracker) to let a collaborator know your branch is ready to be merged.  The collaborator may suggest modifications to your development branch before it can be merged into the **upstream** repository.  In this case, make and commit the additional changes and push the modified branch up to **origin** again.  The original pull request will automatically be modified with the new modifications.
 
 ## Topic Branch Cleanup
 Once your work has been merged by the branch maintainer, it will no longer be necessary to keep the local branch or remote branch, so you can remove them!
 
-Sync your local master:
+Sync your local master, pulling in your newly accepted code:
 
 ```bash
 $ git checkout master
