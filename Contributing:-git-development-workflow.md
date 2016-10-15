@@ -93,7 +93,7 @@ $ git branch topic-13
 $ git checkout topic-13
 Switched to branch 'topic-13'
 ```
-- or alternatively use the convenience option (-b) on checkout to create the branch and check it out in one step - 
+...or alternatively use the convenience option (-b) on checkout to create the branch and check it out in one step... 
 ```bash
 $ git checkout -b topic-13
 Switched to a new branch "topic-13"
