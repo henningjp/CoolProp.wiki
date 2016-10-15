@@ -4,7 +4,7 @@ This documentation aims to document how contributors should work when using Git,
 
 # [[Contributors vs Collaborators|Contributors-vs-Collaborators]]  
   
-The CoolProp collaboration team will use a slightly different [[Collaboration Workflow|Collaboration:-git-development-workflow]] 
+The CoolProp collaboration team will use a slightly different [[Collaboration Workflow|Collaborating:-git-development-workflow]] 
 
 # Contributor Workflow
 
