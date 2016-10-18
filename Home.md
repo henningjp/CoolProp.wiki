@@ -12,8 +12,9 @@ This is a fork of CoolProp/CoolProp and is used for active development and makin
 * User-friendly interface around the full capabilities of NIST REFPROP
 * Cubic equations of state (SRK, PR)
 
-# Development Work Flows
+# Development Guidance 
 
-* [[Contributing: git development workflow|Contributing:-git-development-workflow]]
-* [[Collaborating: git development workflow|Collaborating:-git-development-workflow]]
-* [Information for Developers](http://www.coolprop.org/develop/index.html) of [**CoolProp**](http://www.coolprop.org)
+* [[Contributing: git development workflow|Contributing:-git-development-workflow]]  
+* [[Collaborating: git development workflow|Collaborating:-git-development-workflow]]  
+* [Information for Developers](http://www.coolprop.org/develop/index.html) of [**CoolProp**](http://www.coolprop.org)  
+* [[Coding Guidelines|Coding Guidelines]]
