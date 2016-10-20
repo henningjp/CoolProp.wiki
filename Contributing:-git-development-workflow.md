@@ -103,28 +103,30 @@ $ git status
 $ git commit <filespec>
 ```
 
-Next, merge or rebase your commit against **upstream/master**. With your work done in a **local** topic branch, you’ll want to assist upstream merge by rebasing your commits. You can either do this manually with `fetch` then `rebase`, or use the `pull --rebase` shortcut. You may encounter merge conflicts, which you should fix and then mark as fixed with add, and then continue rebasing with `rebase --continue`. At any stage, you can abort the `rebase` with `rebase --abort` unlike nasty merges which will leave files strewn everywhere.
-
-> CAUTION Please note that once you have pushed your branch remotely you MUST NOT rebase!
+Next, merge or rebase your commit against **upstream/master**.  With your work done in a **local** topic branch, you’ll want to assist upstream merge by rebasing your commits.  You can either do this manually with `fetch` then `rebase`, or use the `pull --rebase` shortcut.  You may encounter merge conflicts, which you should fix and then mark as fixed with add, and then continue rebasing with `rebase --continue`. At any stage, you can abort the `rebase` with `rebase --abort` unlike nasty merges which will leave files strewn everywhere.
 
 ```bash
 $ git fetch upstream
 $ git rebase upstream/master topic-13
 ```
 
-or (uses tracking branch shortcuts):
+or (combine fetch/merge in one step):
 
 ```bash
-$ git pull --rebase
+$ git pull --rebase upstream master
 ```
-> **CAUTION** You must not rebase if you have pushed your branch to **origin**.
+> **CAUTION** You should not rebase once you have pushed your branch to **origin**.  
+
+> **NOTE** Using **rebase** instead of **merge** will bring in any changes from **upstream** and then replay your commits on top of the updated branch.  The benefit of this is that it will not generate a merge commit in the branch's commit log.  If you fetch from **upstream** many times during your development (which you should do periodically to avoid conflicts), a **merge** will generate merge commits each time, cluttering your history with unnecessary entries.  **rebase** will give your upstream collaborator a much cleaner history to review.
 
 If you need to pull master into your branch after it has already been pushed remotely, simply use:
 
 ```bash
-$ git pull
+$ git pull upstream master
 ```
-Push your development branch to **origin** (not master!):
+This will, however, generate a merge commit in your history.  
+
+Next, push your development branch to **origin** (not master!):
 
 ```bash
 $ git push origin topic-13
