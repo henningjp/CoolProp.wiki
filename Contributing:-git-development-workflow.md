@@ -97,6 +97,7 @@ $ git checkout -b topic-13
 Switched to a new branch "topic-13"
 ```
   
+### Commit your Work  
 Now do some work, make some changes then commit them:
 ```bash
 $ git status
@@ -113,6 +114,7 @@ etc.
 $ git commit -m "Put your commit message here that briefly describes your commit."
 ```
   
+### Merge In Any Recent Changes from the **Upstream** Remote  
 Next, merge or rebase your commit against **upstream/master**.  With your work done in a **local** topic branch, you’ll want to assist upstream merge by rebasing your commits.  You can either do this manually with `fetch` then `rebase`, or use the `pull --rebase` shortcut.  You may encounter merge conflicts, which you should fix and then mark as fixed with add, and then continue rebasing with `rebase --continue`. At any stage, you can abort the `rebase` with `rebase --abort` unlike nasty merges which will leave files strewn everywhere.
 
 ```bash
@@ -135,8 +137,9 @@ If you need to pull master into your branch after it has already been pushed rem
 $ git pull upstream master
 ```
 This will, however, generate a merge commit in your history.  
-
-Next, push your development branch to **origin** (not master!):
+  
+### Push Your Development Branch to **Origin**  
+Next, push your development branch to **origin** (not your local master! - rookie mistake):
 
 ```bash
 $ git push origin topic-13
