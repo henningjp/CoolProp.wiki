@@ -55,4 +55,3 @@ The `–no-ff` flag causes the merge to always create a new commit object, even 
 **_Ian & Jorrit need to add content here_**
 
 
-[[Home|Home]]
