@@ -96,13 +96,23 @@ Switched to branch 'topic-13'
 $ git checkout -b topic-13
 Switched to a new branch "topic-13"
 ```
+  
 Now do some work, make some changes then commit them:
-
 ```bash
 $ git status
 $ git commit <filespec>
 ```
-
+  
+Or, if you want to make changes to multiple files under one commit message, add them to the tracking list, then issue one commit.  You can add the commit message to the command line as well.
+```bash
+$ git status
+$ git add <filespec1>
+$ git add <filespec2>
+$ git add <filespec3>
+etc.
+$ git commit -m "Put your commit message here that briefly describes your commit."
+```
+  
 Next, merge or rebase your commit against **upstream/master**.  With your work done in a **local** topic branch, you’ll want to assist upstream merge by rebasing your commits.  You can either do this manually with `fetch` then `rebase`, or use the `pull --rebase` shortcut.  You may encounter merge conflicts, which you should fix and then mark as fixed with add, and then continue rebasing with `rebase --continue`. At any stage, you can abort the `rebase` with `rebase --abort` unlike nasty merges which will leave files strewn everywhere.
 
 ```bash
