@@ -148,7 +148,11 @@ To git@github.com:hobouser/CoolProp.git
 ```
 > **WARNING** Do not pull your changes into your local **master**, push **master** to **origin**, and generate your pull request from there; it will send the complete commit history of your local repository with the pull request and annoy your upstream collaborator on a grand scale.  
 
-This puts your development branch on your forked repository on GitHub. Now you are ready to send a pull request from this branch on **origin** to the **upstream** repository (and update the GitHub issue tracker) to let a collaborator know your branch is ready to be merged.  The collaborator may suggest modifications to your development branch before it can be merged into the **upstream** repository.  In this case, make and commit the additional changes and push the modified branch up to **origin** again.  The original pull request will automatically be modified with the new modifications.
+This puts your development branch on your forked repository on GitHub. Now you are ready to send a pull request from this branch on **origin** to the **upstream** repository (and update the GitHub issue tracker) to let a collaborator know your branch is ready to be merged.  
+* Open your forked repository on Github in your browser  
+* Select the new branch that you just pushed from the drop-down  
+* Submit a new pull request entering a title and a brief description of the request and the commits contained within   
+The collaborator may suggest modifications to your development branch before it can be merged into the **upstream** repository.  In this case, make and commit the additional changes and push the modified branch up to **origin** again.  The original pull request will automatically be modified with the new modifications.
 
 ## Topic Branch Cleanup
 Once your work has been merged by the branch maintainer, it will no longer be necessary to keep the local branch or remote branch, so you can remove them!
